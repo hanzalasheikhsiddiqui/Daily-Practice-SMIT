@@ -8,13 +8,14 @@ let quotes = [
   { text: "It always seems impossible until it’s done.", author: "Nelson Mandela" },
   { text: "Believe you can and you're halfway there.", author: "Theodore Roosevelt" },
   { text: "Your limitation—it’s only your imagination.", author: "Unknown" },
-  { text: "Wake up with determination. Go to bed with satisfaction.", author: "Unknown" }
-];
+  { text: "Wake up with determination. Go to bed with satisfaction.", author: "Unknown" }];
+
 
 document.getElementById("generate-btn").addEventListener("click", () => {
   let randomIndex = Math.floor(Math.random() * quotes.length);
   let randomQuote = quotes[randomIndex];
 
+  
   document.getElementById("quote").textContent = `"${randomQuote.text}"`;
-  document.getElementById("author").textContent = `— ${randomQuote.author}`;
-});
+  document.getElementById("author").textContent = `— ${randomQuote.author}`;});
+
