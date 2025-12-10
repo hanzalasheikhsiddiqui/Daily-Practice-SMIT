@@ -1,11 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
 
-* {
+*{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: 'Poppins', sans-serif;
 }
+
 
 body {
   background: linear-gradient(135deg, #4facfe, #00f2fe);
@@ -14,6 +15,7 @@ body {
   align-items: center;
   justify-content: center;
 }
+
 
 .container {
   background: #ffffff;
@@ -25,10 +27,12 @@ body {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 
+
 h1 {
   color: #333;
   margin-bottom: 20px;
 }
+
 
 .quote-box {
   margin: 20px 0;
@@ -38,17 +42,20 @@ h1 {
   min-height: 120px;
 }
 
+
 #quote {
   font-size: 1.2rem;
   color: #444;
   margin-bottom: 10px;
 }
 
+
 #author {
   display: block;
   color: #777;
   font-size: 0.9rem;
 }
+
 
 button {
   background: #4facfe;
@@ -60,6 +67,7 @@ button {
   cursor: pointer;
   transition: 0.3s;
 }
+
 
 button:hover {
   background: #00f2fe;
