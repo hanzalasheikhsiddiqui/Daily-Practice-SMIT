@@ -6,8 +6,6 @@
   box-sizing: border-box;
   font-family: 'Poppins', sans-serif;
 }
-
-
 body {
   background: linear-gradient(135deg, #4facfe, #00f2fe);
   height: 100vh;
@@ -15,8 +13,6 @@ body {
   align-items: center;
   justify-content: center;
 }
-
-
 .container {
   background: #ffffff;
   border-radius: 20px;
@@ -26,14 +22,10 @@ body {
   text-align: center;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
-
-
 h1 {
   color: #333;
   margin-bottom: 20px;
 }
-
-
 .quote-box {
   margin: 20px 0;
   background: #f5f5f5;
@@ -41,22 +33,16 @@ h1 {
   border-radius: 15px;
   min-height: 120px;
 }
-
-
 #quote {
   font-size: 1.2rem;
   color: #444;
   margin-bottom: 10px;
 }
-
-
 #author {
   display: block;
   color: #777;
   font-size: 0.9rem;
 }
-
-
 button {
   background: #4facfe;
   border: none;
@@ -67,8 +53,7 @@ button {
   cursor: pointer;
   transition: 0.3s;
 }
-
-
 button:hover {
   background: #00f2fe;
 }
+
